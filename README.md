@@ -57,6 +57,13 @@ Discover engaging content that helps you understand emotions, habits, relationsh
 - **Updated:** 15 Jun 2026
 - **Developer:** Nexora st
 
+## Business / App Purchase Inquiry
+
+If anyone wants to buy this app or discuss business opportunities, feel free to contact us:
+
+- **Email:** bijaymandal1479@gmail.com
+- **Phone:** +977-9814797059
+
 ## Support
 
 - **Email:** bijaymandal1479@gmail.com
